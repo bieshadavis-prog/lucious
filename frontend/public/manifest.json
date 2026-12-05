@@ -1,0 +1,16 @@
+{
+  "name": "LUCIUS v6.0 Merged",
+  "short_name": "Lucius",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b0f1a",
+  "theme_color": "#7c5cff",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

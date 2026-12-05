@@ -1,0 +1,36 @@
+{
+  "_note": "MODEL CONFIG \u2014 to use a newly released model, edit the FIRST entry in that provider's list (one-line change). Mansa Musa tries models in order and automatically falls back to the next when one fails or is unavailable. Override this file's location with the LUCIUS_MODELS_FILE environment variable.",
+  "gemini": [
+    "gemini-3.5-flash",
+    "gemini-flash-latest",
+    "gemma-4-26b-a4b-it"
+  ],
+  "openai": [
+    "gpt-4o",
+    "gpt-4o-mini"
+  ],
+  "grok": [
+    "grok-3",
+    "grok-3-mini"
+  ],
+  "anthropic": [
+    "claude-sonnet-4-5",
+    "claude-3-5-haiku-latest"
+  ],
+  "deepseek": [
+    "deepseek-chat",
+    "deepseek-reasoner"
+  ],
+  "mistral": [
+    "mistral-large-latest",
+    "mistral-small-latest"
+  ],
+  "openrouter": [
+    "openai/gpt-4o-mini",
+    "anthropic/claude-sonnet-4-5"
+  ],
+  "local": [
+    "deepseek-r1",
+    "llama3.1"
+  ]
+}

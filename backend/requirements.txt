@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+psutil
+httpx
+pydantic
+cryptography
+python-multipart
+pypdf
